@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Rustic Retreat for wedding bookings, venue tours, and inquiries. Located 99km from Edmonton near Lac La Nonne. Email: rusticretreatalberta@gmail.com | Phone: (780) 210-6252">
+    <meta name="keywords" content="contact Rustic Retreat, book wedding venue, venue tour, Edmonton wedding venue contact, Alberta rustic venue">
+    <meta name="author" content="Rustic Retreat">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact Rustic Retreat - Book Your Wedding">
+    <meta property="og:description" content="Get in touch to book your dream wedding at Rustic Retreat. Schedule a tour or check availability.">
+
+    <title>Contact Us - Rustic Retreat Wedding Venue</title>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">Rustic <span>Retreat</span></a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="cabin.html" class="nav-link">The Cabin</a></li>
+                <li><a href="decor.html" class="nav-link">Décor House</a></li>
+                <li><a href="weddings.html" class="nav-link">Weddings</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="hero" style="background-image: linear-gradient(rgba(45, 80, 22, 0.6), rgba(45, 80, 22, 0.4)), url('images/contact-hero.jpg'); height: 50vh; min-height: 400px;">
+        <div class="hero-content">
+            <h1>Get in Touch</h1>
+            <p class="hero-subtitle">Let's Start Planning Your Celebration</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>We'd love to hear from you! Whether you're ready to book or just starting to explore venues, reach out and let's discuss how Rustic Retreat can make your wedding dreams come true.</p>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:rusticretreatalberta@gmail.com" style="color: inherit;">rusticretreatalberta@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+17802106252" style="color: inherit;">(780) 210-6252</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>99km from Edmonton<br>Near Lac La Nonne, Alberta</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Season</h4>
+                            <p>June - September<br>Weekends Only</p>
+                        </div>
+                    </div>
+
+                    <h4 style="color: var(--gold); margin-top: 2rem; margin-bottom: 1rem;">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/rustic.retreat.alberta/" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/1ZvcmFLDSr/" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                    <p style="margin-top: 1rem; font-size: 0.9rem;">@rustic.retreat.alberta</p>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3 style="color: var(--forest-green); margin-bottom: 1.5rem;">Send Us a Message</h3>
+                    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="wedding-date">Preferred Wedding Date</label>
+                            <input type="date" id="wedding-date" name="wedding-date">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="package">Package Interest</label>
+                            <select id="package" name="package" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-family: var(--font-body); font-size: 1rem;">
+                                <option value="">Select a package</option>
+                                <option value="3-day">3-Day Package ($4,500)</option>
+                                <option value="5-day">5-Day Package ($5,500) - Most Popular</option>
+                                <option value="10-day">10-Day Package ($8,500)</option>
+                                <option value="undecided">Not sure yet</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guests">Estimated Guest Count</label>
+                            <input type="number" id="guests" name="guests" min="1" max="80" placeholder="Up to 80 guests">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required placeholder="Tell us about your wedding vision, ask questions, or request a venue tour..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; cursor: pointer;">Send Message</button>
+                    </form>
+                    <p style="font-size: 0.9rem; color: var(--light-text); margin-top: 1rem; text-align: center;">We typically respond within 24-48 hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section bg-cream">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div style="background-color: var(--white); padding: 2rem; border-radius: 10px; margin-bottom: 1.5rem; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="color: var(--forest-green); margin-bottom: 1rem;"><i class="fas fa-question-circle text-gold" style="margin-right: 10px;"></i>How do I book Rustic Retreat?</h3>
+                    <p>Contact us via email, phone, or the form above to check availability. We'll schedule a tour if desired, then provide a contract once you're ready to book. A deposit secures your dates.</p>
+                </div>
+
+                <div style="background-color: var(--white); padding: 2rem; border-radius: 10px; margin-bottom: 1.5rem; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="color: var(--forest-green); margin-bottom: 1rem;"><i class="fas fa-question-circle text-gold" style="margin-right: 10px;"></i>Can I visit the venue before booking?</h3>
+                    <p>Absolutely! We encourage couples to tour the property. Contact us to schedule a visit and see firsthand why Rustic Retreat is the perfect setting for your celebration.</p>
+                </div>
+
+                <div style="background-color: var(--white); padding: 2rem; border-radius: 10px; margin-bottom: 1.5rem; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="color: var(--forest-green); margin-bottom: 1rem;"><i class="fas fa-question-circle text-gold" style="margin-right: 10px;"></i>What if I want a shorter or longer package?</h3>
+                    <p>Our 3, 5, and 10-day packages cover most needs, but we're open to discussing custom arrangements. Reach out to discuss your specific vision and timeline.</p>
+                </div>
+
+                <div style="background-color: var(--white); padding: 2rem; border-radius: 10px; margin-bottom: 1.5rem; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="color: var(--forest-green); margin-bottom: 1rem;"><i class="fas fa-question-circle text-gold" style="margin-right: 10px;"></i>Do you provide vendors or catering?</h3>
+                    <p>We provide the venue and facilities. You're welcome to bring in your own vendors or caterers of choice. We can share recommendations if helpful.</p>
+                </div>
+
+                <div style="background-color: var(--white); padding: 2rem; border-radius: 10px; margin-bottom: 1.5rem; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="color: var(--forest-green); margin-bottom: 1rem;"><i class="fas fa-question-circle text-gold" style="margin-right: 10px;"></i>What about parking and accessibility?</h3>
+                    <p>We have ample parking for all guests. For specific accessibility questions, please contact us to discuss your needs.</p>
+                </div>
+
+                <div style="background-color: var(--white); padding: 2rem; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="color: var(--forest-green); margin-bottom: 1rem;"><i class="fas fa-question-circle text-gold" style="margin-right: 10px;"></i>What's the weather like in summer?</h3>
+                    <p>June through September typically offers beautiful weather in Alberta, with warm days and cool evenings—perfect for outdoor celebrations. We recommend having a backup plan for ceremonies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Availability Notice -->
+    <section class="section">
+        <div class="container text-center">
+            <div style="max-width: 800px; margin: 0 auto; background-color: var(--forest-green); color: white; padding: 3rem; border-radius: 10px;">
+                <h2 style="color: white; margin-bottom: 1rem;">Limited Availability</h2>
+                <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; margin-bottom: 1.5rem;">We intentionally limit bookings to ensure quality. 2026 has limited spots remaining, and 2027 is now open for bookings.</p>
+                <div style="display: inline-block; background-color: var(--gold); color: white; padding: 1rem 2rem; border-radius: 5px; font-weight: 600; margin-top: 1rem;">
+                    <i class="fas fa-calendar-check" style="margin-right: 10px;"></i>
+                    Book Early to Secure Your Dates
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">Rustic <span>Retreat</span></div>
+            <p>Where Weekends Become Celebrations</p>
+
+            <div class="social-links" style="justify-content: center;">
+                <a href="https://www.instagram.com/rustic.retreat.alberta/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/share/1ZvcmFLDSr/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="cabin.html">The Cabin</a>
+                <a href="decor.html">Décor House</a>
+                <a href="weddings.html">Weddings</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Rustic Retreat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
