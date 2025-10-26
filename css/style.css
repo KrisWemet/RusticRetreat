@@ -11,6 +11,10 @@
     --cream: #faf8f5;
     --dark-text: #333333;
     --light-text: #666666;
+    --charcoal: #2f2a28;
+    --taupe: #b8a48a;
+    --hero-overlay-start: rgba(47, 42, 40, 0.7);
+    --hero-overlay-end: rgba(184, 164, 138, 0.45);
 
     --font-heading: 'Playfair Display', serif;
     --font-body: 'Lato', sans-serif;
@@ -202,7 +206,7 @@ p {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(rgba(45, 80, 22, 0.5), rgba(45, 80, 22, 0.3));
+    background: linear-gradient(var(--hero-overlay-start), var(--hero-overlay-end));
 }
 
 .hero-content {
